@@ -1,0 +1,12 @@
+task_name: tongue_color_3class
+class_map:
+  0: healthy
+  2: red
+  3: purple
+priority:
+  - 2
+  - 3
+  - 0
+image_size: 224
+seed: 42
+
